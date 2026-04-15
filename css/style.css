@@ -1,0 +1,67 @@
+/* Algemene stijl */
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Header met achtergrondafbeelding */
+header {
+    background-image: url("../afbeeldingen/header.jpg");
+    background-size: cover;
+    background-position: center;
+    color: rgb(29, 12, 141);
+    text-align: center;
+    padding: 40px 10px;
+}
+
+/* Layout */
+.container {
+    display: block;
+    padding: 10px;
+}
+
+/* Linkerdeel */
+.links {
+    background-color: #f0f0f0;
+    padding: 10px;
+}
+
+/* Rechterdeel */
+.rechts {
+    background-color: #dfefff;
+    padding: 10px;
+}
+
+/* Blokken */
+.blok {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.blok img {
+    width: 100px;
+    margin-left: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* MEDIA QUERY (tablet/desktop) */
+@media (min-width: 768px) {
+
+    .container {
+        display: grid;
+        grid-template-columns: 2fr 9fr;
+        gap: 10px;
+    }
+
+    .blok img {
+        width: 150px;
+    }
+}
